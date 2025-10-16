@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Artigo de opinião sobre inteligência artificial</title>
+    <style>
+      body {
+        background-color: white;
+        color: black;
+        font-family: arial;
+        text-align: center;
+      }
+
+      /* --- ANIMAÇÕES --- */
+
+      /* 1️⃣ Imagem deslizando para os lados */
+      .imagem-movendo {
+        position: relative;
+        animation: mover 3s infinite alternate ease-in-out;
+      }
+
+      @keyframes mover {
+        from { left: 0px; }
+        to { left: 100px; }
+      }
+
+      /* 2️⃣ Imagem pulando (vai pra cima e desce) */
+      .imagem-pulando {
+        position: relative;
+        animation: pular 1.5s infinite ease-in-out;
+      }
+
+      @keyframes pular {
+        0%, 100% { top: 0px; }
+        50% { top: -30px; }
+      }
+
+      /* 3️⃣ Apenas estilo geral para as imagens */
+      img {
+        border-radius: 10px;
+        margin: 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Artigo de opinião sobre inteligência artificial</h1>
+
+    <!-- Imagem normal -->
+    <img src="https://i.postimg.cc/K3Lnz6My/images.jpg" alt="imagem fixa" width="250">
+
+    <!-- 1️⃣ Imagem que desliza -->
+    <img class="imagem-movendo" src="https://i.postimg.cc/K3Lnz6My/images.jpg" alt="imagem movendo" width="250">
+
+    <!-- 2️⃣ Imagem que pula -->
+    <img class="imagem-pulando" src="https://i.postimg.cc/K3Lnz6My/images.jpg" alt="imagem pulando" width="250">
+
+    <p>Essas animações foram feitas apenas com CSS!</p>
+  </body>
+</html>
